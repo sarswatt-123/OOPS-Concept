@@ -67,3 +67,6 @@ print("Coordinates of p2",p2)
 print(p1.euclidian_distance(p2))
 print(p1.distance_from_origin()) """
 
+
+# end of code 
+
