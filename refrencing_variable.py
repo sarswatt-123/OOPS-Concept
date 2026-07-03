@@ -3,3 +3,5 @@
 # P = class()
 
 # p is only a refrencing variable not a object 
+
+a='person'
